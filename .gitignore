@@ -1,0 +1,8 @@
+Include/
+Lib/
+Scripts/
+share/
+.env
+__pycache__/
+pyenv.cfg
+.gitignore
